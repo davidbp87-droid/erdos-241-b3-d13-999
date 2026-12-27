@@ -1,0 +1,23 @@
+{
+ "literature_best_diameter": 1013,
+ "previous_our_diameter": 1009,
+ "our_best": {
+  "set": [
+   0,
+   13,
+   30,
+   79,
+   129,
+   222,
+   471,
+   495,
+   658,
+   864,
+   968,
+   989,
+   999
+  ],
+  "diameter": 999
+ },
+ "target": "<=1008 met"
+}
