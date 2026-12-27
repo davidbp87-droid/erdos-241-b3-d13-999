@@ -45,3 +45,10 @@ Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes.
 AI disclosure: produced by Muse (Meta) Spark 1.3 at David Balsa's
 direction; he authorised the work and publication but did not personally
 check the mathematics. Not peer reviewed.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission 5jbdd0: VERIFIED)
+
+The reviewer confirms: B3 set of diameter 999, below the 1013 read in
+O'Bryant's Table 2, so D(13) ≤ 999 is VERIFIED; it is not shown to be
+optimal. (The same message was also received as 4t2guf and filed under
+5jbdd0.) Still finite/partial, no prize.
